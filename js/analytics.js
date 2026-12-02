@@ -163,7 +163,7 @@ export function trackGameRound(game, rounds) {
 document.addEventListener("click", (event) => {
     const target = event.target.closest("button, a");
     if (!target) return;
-    // Links count by destination. The donation banner counts its own.
+    // Links count by destination. The donation strip counts its own.
     if (target.tagName === "A" && !target.closest("[data-support]")) {
         const link = linkEvent(target);
         if (link) trackEvent(...link);
